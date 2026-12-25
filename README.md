@@ -1,40 +1,40 @@
-# 26-1_local_thon_frontend
+# 공방거리 스탬프 투어
 
-수원 공방거리 NFC 스탬프 투어 웹 앱 프론트엔드입니다.
+수원 행궁동 공방거리의 NFC 토템에 폰을 대면 가게 캐릭터 스탬프가 모이는 웹 서비스입니다. 2026 로커톤 출품작입니다.
 
-## 기술 스택
+팀원이 기획, 캐릭터와 화면 디자인, 발표를 맡았고, 저는 프론트엔드와 [서버](https://github.com/pyo-dev03/26-1_local_thon_backend), DB 구현을 맡았습니다.
 
-- Next.js 16 (App Router)
-- React 19
-- TypeScript
-- Tailwind CSS 4
-- shadcn/ui
+## 할 수 있는 일
 
-## 실행 방법 (npm)
+- 토템에 폰을 대어 스탬프 모으기
+- 지도에서 13개 가게와 토템 위치 보기
+- 가게 소개, 영업시간, 예약 링크 보기
+- 한국어와 영어로 보기
+- **체험 모드(`/demo`)**: 토템 없이 가게를 눌러 전체 흐름 써 보기
+
+## 주요 결정
+
+- **못 모은 스탬프는 흑백으로 보여줍니다.** 실루엣과 물음표를 차례로 써 본 뒤, 어떤 캐릭터인지 알아볼 수 있는 쪽으로 바꿨습니다.
+- **체험 모드도 실제와 같은 API를 씁니다.** 체험용 사용자 ID를 따로 두어 실제 기록과 섞이지 않습니다.
+- **브라우저는 `/api`로만 요청합니다.** `next.config.mjs`가 요청을 FastAPI 서버로 넘깁니다.
+
+## 실행
+
+서버를 먼저 `http://localhost:8000`에 띄웁니다. 다른 주소를 쓰려면 `.env.example`을 참고해 `BACKEND_URL`을 정합니다.
 
 ```bash
-cd 26-1_local_thon_frontend
 npm install
 npm run dev
 ```
 
-개발 서버: [http://localhost:3000](http://localhost:3000)
-
-## 빌드
-
-```bash
-npm run build
-npm start
-```
-
-## 디렉터리 구조
+## 구조
 
 ```
-app/          # 페이지 라우트
-components/   # UI·도메인 컴포넌트
-hooks/        # 커스텀 훅
-lib/          # 데이터·유틸·i18n
-public/       # 정적 에셋
+app/          페이지
+components/   화면 부품
+hooks/        스탬프 상태
+lib/          가게 데이터, API 요청, 체험 모드, 번역
+public/       캐릭터와 가게 사진
 ```
 
-디자인 토큰은 `DESIGN.md`를 참고하세요.
+기술: Next.js 16, React 19, TypeScript, Tailwind CSS 4

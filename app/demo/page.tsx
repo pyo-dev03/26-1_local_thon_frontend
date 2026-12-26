@@ -11,7 +11,7 @@ import { StampProgress } from '@/components/stamp-grid'
 import { MascotAura } from '@/components/mascot-image'
 import { LanguageToggle } from '@/components/language-toggle'
 import { cn } from '@/lib/utils'
-import { Nfc, RotateCcw, ChevronLeft, Check, Sparkles } from 'lucide-react'
+import { Nfc, RotateCcw, ChevronLeft, Check } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 function DemoContent() {
@@ -56,12 +56,7 @@ function DemoContent() {
           >
             <ChevronLeft className="w-5 h-5 text-foreground" />
           </Link>
-          <div className="flex-1 flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary text-primary-foreground text-badge">
-              <Sparkles className="w-3 h-3" />
-              {t('demo.badge')}
-            </span>
-          </div>
+          <div className="flex-1" />
           <LanguageToggle compact />
           <button
             onClick={() => setShowResetConfirm(true)}

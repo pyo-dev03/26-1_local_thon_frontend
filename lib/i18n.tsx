@@ -176,7 +176,6 @@ const translations: Record<Language, Record<string, string>> = {
     'stampSuccess.progress': '진행률',
 
     // 데모 모드
-    'demo.badge': '데모 모드',
     'demo.subtitle': '공방을 탭하여 NFC 태깅을 시연해보세요',
     'demo.reset': '리셋',
     'demo.resetConfirm': '스탬프를 전부 초기화할까요?',
@@ -379,7 +378,6 @@ const translations: Record<Language, Record<string, string>> = {
     'stampSuccess.progress': 'Progress',
 
     // 데모 모드
-    'demo.badge': 'Demo Mode',
     'demo.subtitle': 'Tap a workshop to simulate NFC tagging',
     'demo.reset': 'Reset',
     'demo.resetConfirm': 'Reset all demo stamps?',

@@ -6,7 +6,8 @@ import { useDemoMode } from '@/lib/demo-mode'
 import { useI18n } from '@/lib/i18n'
 import { Sparkles, X } from 'lucide-react'
 
-// 데모 모드가 켜져 있는 동안 모든 페이지 상단 중앙에 떠 있는 표시 + 종료 버튼.
+// 데모 모드가 켜져 있는 동안 모든 페이지 맨 위에 놓이는 띠 + 종료 버튼.
+// 떠 있지 않고 자리를 차지해, 각 페이지 헤더의 제목과 언어 버튼을 가리지 않는다.
 // 이 버튼을 눌러야만 데모 모드가 끝나고 홈(일반 사용자)으로 돌아간다.
 export function DemoModeBanner() {
   const { isDemoMode, exitDemoMode } = useDemoMode()
@@ -21,7 +22,7 @@ export function DemoModeBanner() {
   }
 
   return (
-    <div className="fixed top-3 left-1/2 -translate-x-1/2 z-[70] flex items-center gap-1.5 pl-1.5 pr-1.5 py-1.5 rounded-full bg-primary text-primary-foreground shadow-lg">
+    <div className="flex items-center justify-between px-3 py-1.5 bg-primary text-primary-foreground">
       <Link
         href="/demo"
         className="flex items-center gap-1.5 pl-1.5 pr-2 py-0.5 rounded-full hover:bg-primary-foreground/20 transition-colors"

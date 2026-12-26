@@ -58,9 +58,9 @@ export default function RootLayout({
         <I18nProvider>
           <DemoModeProvider>
             <main className="max-w-md mx-auto">
+              <DemoModeBanner />
               {children}
             </main>
-            <DemoModeBanner />
             <BottomNav />
           </DemoModeProvider>
         </I18nProvider>
